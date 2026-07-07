@@ -1,6 +1,6 @@
-# XSTAR
+# xboot.org
 
-XSTAR 嵌入式开发框架组织页面。
+Open-source projects for embedded systems — bootloaders, SoC tools, inference engines, graphics libraries, and more.
 
-- 文档：https://xboot.github.io/ystar/
-- GitHub：https://github.com/xboot
+- Website: https://xboot.org
+- GitHub: https://github.com/xboot
